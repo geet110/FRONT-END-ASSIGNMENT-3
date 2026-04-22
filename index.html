@@ -1,0 +1,63 @@
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title> Student Dashboard</title>
+  <link rel="stylesheet" href="style.css">
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+</head>
+<body><div class="sidebar">
+  <h2>🎓 Dashboard</h2>
+  <ul>
+    <li onclick="showSection('home')">🏠 Home</li>
+    <li onclick="showSection('profile')">👤 Profile</li>
+    <li onclick="showSection('marks')">📊 Marks</li>
+    <li onclick="showSection('tasks')">✅ Tasks</li>
+  </ul>
+</div><div class="main">
+  <div class="topbar">
+    <h1>Welcome, GEET 👋</h1>
+    <button onclick="toggleDarkMode()">🌙</button>
+  </div>  <!-- Home -->  <div id="home" class="section">
+    <div class="grid">
+      <div class="card gradient">
+        <h3>Attendance</h3>
+        <p>72%</p>
+      </div>
+      <div class="card gradient">
+        <h3>Assignments</h3>
+        <p>3 Pending</p>
+      </div>
+      <div class="card gradient">
+        <h3>CGPA</h3>
+        <p>7.5</p>
+      </div>
+    </div>
+  </div>  <!-- Profile -->  <div id="profile" class="section" style="display:none;">
+    <div class="card">
+      <h2>Profile</h2>
+      <p><strong>Name:</strong> Geet Khosla </p>
+      <p><strong>Course:</strong> BCA hons with research in (AI &DS)</p>
+      <p><strong>Semester:</strong> 2</p>
+    </div>
+  </div>  <!-- Marks -->  <div id="marks" class="section" style="display:none;">
+    <div class="card">
+      <h2>Marks</h2>
+      <table>
+        <tr><th>Subject</th><th>Marks</th></tr>
+        <tr><td>Maths</td><td>85</td></tr>
+        <tr><td>Programming</td><td>90</td></tr>
+        <tr><td>Data Structures</td><td>88</td></tr>
+      </table>
+    </div>
+  </div>   
+  <div id="tasks" class="section" style="display:none;">
+    <div class="card">
+      <h2>Tasks</h2>
+      <div class="task-input">
+        <input type="text" id="taskInput" placeholder="Enter task">
+        <button onclick="addTask()">Add</button>
+      </div>
+      <ul id="taskList"></ul>
+    </div>
+  </div>
+</div><script src="script.js"></script></body>
